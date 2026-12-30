@@ -1,4 +1,4 @@
-# Hi! I'm a Web Developer.
+<!-- # Hi! I'm a Web Developer.
 
 ## 💅 Frontend
      
@@ -18,7 +18,7 @@
                
 ## 🛢 Database
 
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql) ![TypeORM](https://img.shields.io/badge/-TypeORM-333333?style=flat&logo=typeorm)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql) ![TypeORM](https://img.shields.io/badge/-TypeORM-333333?style=flat&logo=typeorm) -->
 
 <!-- ## 📖 Currently learning
 
